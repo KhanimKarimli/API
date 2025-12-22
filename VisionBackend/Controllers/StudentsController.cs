@@ -4,7 +4,6 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System.Net;
 using VisionBackend.DAL;
-using VisionBackend.Entities.DTOs;
 using VisionBackend.Entities.DTOs.StudentDTOs;
 using VisionBackend.Entities.EfCore;
 

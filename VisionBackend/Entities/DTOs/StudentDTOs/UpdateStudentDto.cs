@@ -1,4 +1,4 @@
-﻿namespace VisionBackend.Entities.DTOs
+﻿namespace VisionBackend.Entities.DTOs.StudentDTOs
 {
     public class UpdateStudentDto
     {

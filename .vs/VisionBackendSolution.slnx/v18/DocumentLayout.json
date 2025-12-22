@@ -1,7 +1,24 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\API\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{502F28F5-CC04-ADDA-2D71-BE2677A755BB}|VisionBackend\\VisionBackend.csproj|c:\\users\\user\\desktop\\api\\visionbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{502F28F5-CC04-ADDA-2D71-BE2677A755BB}|VisionBackend\\VisionBackend.csproj|solutionrelative:visionbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F28F5-CC04-ADDA-2D71-BE2677A755BB}|VisionBackend\\VisionBackend.csproj|c:\\users\\user\\desktop\\api\\visionbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F28F5-CC04-ADDA-2D71-BE2677A755BB}|VisionBackend\\VisionBackend.csproj|solutionrelative:visionbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F28F5-CC04-ADDA-2D71-BE2677A755BB}|VisionBackend\\VisionBackend.csproj|c:\\users\\user\\desktop\\api\\visionbackend\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F28F5-CC04-ADDA-2D71-BE2677A755BB}|VisionBackend\\VisionBackend.csproj|solutionrelative:visionbackend\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F28F5-CC04-ADDA-2D71-BE2677A755BB}|VisionBackend\\VisionBackend.csproj|c:\\users\\user\\desktop\\api\\visionbackend\\visionbackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{502F28F5-CC04-ADDA-2D71-BE2677A755BB}|VisionBackend\\VisionBackend.csproj|solutionrelative:visionbackend\\visionbackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -40,8 +57,53 @@
               "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\API\\VisionBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "VisionBackend\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\API\\VisionBackend\\appsettings.json",
+              "RelativeToolTip": "VisionBackend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T11:56:44.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\API\\VisionBackend\\Program.cs",
+              "RelativeDocumentMoniker": "VisionBackend\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\API\\VisionBackend\\Program.cs",
+              "RelativeToolTip": "VisionBackend\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T11:55:10.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\API\\VisionBackend\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "VisionBackend\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\API\\VisionBackend\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "VisionBackend\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAADAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:12:18.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VisionBackend.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\API\\VisionBackend\\VisionBackend.csproj",
+              "RelativeDocumentMoniker": "VisionBackend\\VisionBackend.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\API\\VisionBackend\\VisionBackend.csproj",
+              "RelativeToolTip": "VisionBackend\\VisionBackend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T12:03:06.459Z"
             }
           ]
         }

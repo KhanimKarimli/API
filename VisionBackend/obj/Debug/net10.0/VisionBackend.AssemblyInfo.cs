@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VisionBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0885b164227ce63d9e5608f669ae0ecafe2a659")]
 [assembly: System.Reflection.AssemblyProductAttribute("VisionBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VisionBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

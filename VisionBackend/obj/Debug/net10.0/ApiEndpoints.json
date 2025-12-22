@@ -72,7 +72,7 @@
       },
       {
         "Name": "dto",
-        "Type": "VisionBackend.Entities.DTOs.UpdateStudentDto",
+        "Type": "VisionBackend.Entities.DTOs.StudentDTOs.UpdateStudentDto",
         "IsRequired": true
       }
     ],
