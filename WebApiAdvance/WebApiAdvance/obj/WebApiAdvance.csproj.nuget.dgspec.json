@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\source\\repos\\WebApiAdvance\\WebApiAdvance\\WebApiAdvance.csproj": {}
+    "C:\\Users\\User\\Desktop\\API\\WebApiAdvance\\WebApiAdvance\\WebApiAdvance.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\source\\repos\\WebApiAdvance\\WebApiAdvance\\WebApiAdvance.csproj": {
+    "C:\\Users\\User\\Desktop\\API\\WebApiAdvance\\WebApiAdvance\\WebApiAdvance.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\source\\repos\\WebApiAdvance\\WebApiAdvance\\WebApiAdvance.csproj",
+        "projectUniqueName": "C:\\Users\\User\\Desktop\\API\\WebApiAdvance\\WebApiAdvance\\WebApiAdvance.csproj",
         "projectName": "WebApiAdvance",
-        "projectPath": "C:\\Users\\User\\source\\repos\\WebApiAdvance\\WebApiAdvance\\WebApiAdvance.csproj",
+        "projectPath": "C:\\Users\\User\\Desktop\\API\\WebApiAdvance\\WebApiAdvance\\WebApiAdvance.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\source\\repos\\WebApiAdvance\\WebApiAdvance\\obj\\",
+        "outputPath": "C:\\Users\\User\\Desktop\\API\\WebApiAdvance\\WebApiAdvance\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
